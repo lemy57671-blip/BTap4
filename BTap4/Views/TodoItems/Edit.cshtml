@@ -1,0 +1,29 @@
+﻿@model BTap4.Models.TodoItem
+
+<h2>Sửa công việc</h2>
+<hr />
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label>Mã công việc</label>
+        <input class="form-control" value="@Model.Id" disabled />
+    </div>
+
+    <div class="mb-3">
+        <label>Tên công việc</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsDone" class="form-check-input" />
+        <label class="form-check-label">Trạng thái hoàn thành</label>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Sửa</button>
+</form>
+
+<p class="mt-2">
+    <a asp-action="Index">Quay trở lại</a>
+</p>

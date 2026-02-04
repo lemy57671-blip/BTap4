@@ -1,0 +1,15 @@
+﻿@model BTap4.Models.TodoItem
+
+<h2>Xoá công việc</h2>
+<hr />
+
+<p>Bạn có chắc muốn xoá công việc này không?</p>
+
+<p><b>Mã:</b> @Model.Id</p>
+<p><b>Tên:</b> @Model.Name</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button class="btn btn-danger" type="submit">Xoá</button>
+    <a asp-action="Index" class="btn btn-secondary">Quay trở lại</a>
+</form>

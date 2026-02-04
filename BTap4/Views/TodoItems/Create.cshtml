@@ -1,0 +1,28 @@
+﻿@model BTap4.Models.TodoItem
+
+<h2>Thêm mới công việc</h2>
+<hr />
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label>Mã công việc</label>
+        <input asp-for="Id" class="form-control" />
+        <span asp-validation-for="Id" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label>Tên công việc</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="form-check mb-3">
+        <input asp-for="IsDone" class="form-check-input" />
+        <label class="form-check-label">Trạng thái hoàn thành</label>
+    </div>
+
+    <button class="btn btn-primary" type="submit">Tạo mới</button>
+</form>
+
+<p class="mt-2">
+    <a asp-action="Index">Quay trở lại</a>
+</p>

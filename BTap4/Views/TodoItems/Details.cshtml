@@ -1,0 +1,16 @@
+﻿@model BTap4.Models.TodoItem
+
+<h2>Chi tiết công việc</h2>
+<hr />
+
+<p><b>Mã công việc:</b> @Model.Id</p>
+<p><b>Tên công việc:</b> @Model.Name</p>
+<p>
+    <b>Trạng thái:</b>
+    <input type="checkbox" disabled @(Model.IsDone ? "checked" : "") />
+</p>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.Id">Sửa</a> |
+    <a asp-action="Index">Quay trở lại</a>
+</p>
